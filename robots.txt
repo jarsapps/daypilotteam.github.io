@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://daypilotteam.github.io/sitemap.xml
+Sitemap: https://jarsapps.github.io/sitemap.xml
